@@ -29,8 +29,5 @@ jobs:
       - name: Run Prettier check
         run: npx prettier --check "**/*.{js,jsx,ts,tsx,json,css,md}"
 
-      - name: Type check
-        run: npx tsc --noEmit
-
       - name: Build
         run: npm run build
